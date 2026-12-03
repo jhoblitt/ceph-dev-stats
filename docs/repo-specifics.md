@@ -283,8 +283,9 @@ project.
 - **ceph:** 31 components (RGW, CephFS, RBD, Core, Monitor, Manager,
   Dashboard, cephadm, …), most set by ceph/ceph's labeler from the paths a
   pull request touches, so one pull request often carries several. Process
-  labels are `needs-*`, `need-*`, `wip-*`, `releng-audit-*`, `backport*` and
-  `ui-tested-*`.
+  labels are patterns such as `needs-*`, `wip-*`, `releng-audit-*` and
+  `backport*`, and single labels such as `do-not-merge`, `ready-to-merge`
+  and `bluestore-needs-qa`; the table lists them all.
 - **Where:** `data/labels.yaml`, `internal/tables/labels.go`.
 - **Found:** `cephstats check`, which fails on a label carried by five or
   more pull requests that nothing classifies.
