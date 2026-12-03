@@ -11,8 +11,10 @@ trailer_keys:
   - assisted-by
   - assistant-by
   - claude-session
-  # A misspelt Assisted-by, and Assisted-by with an AI- prefix.
+  # Misspellings of Assisted-by, and Assisted-by with an AI- prefix.
   - assited-by
+  - assited--by
+  - assisetd-by
   - ai-assisted-by
   # Generated-by, naming the model that generated the commit.
   - generated-by

@@ -122,6 +122,8 @@ components:
 process:
   - 'needs-*'
   - 'need-*'
+  # BlueStore's own queue for QA, on pull requests that carry bluestore too.
+  - bluestore-needs-qa
   - 'wip-*'
   - 'releng-audit-*'
   - 'backport*'
