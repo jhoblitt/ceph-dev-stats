@@ -76,9 +76,16 @@ families:
   - id: openai
     name: OpenAI
     patterns: ['codex', 'chatgpt', '\bgpt', 'openai']
+  # Antigravity is Google's coding tool, named with or without the Gemini
+  # model it ran: "Antigravity-1.5.31", "Antigravity:gemini-4-neon".
   - id: gemini
     name: Gemini
-    patterns: ['gemini']
+    patterns: ['gemini', 'antigravity']
+  # GLM is Zhipu AI's model, named alone or after the tool that ran it:
+  # "GLM", "OpenCode-2.5.1:GLM-5.3".
+  - id: glm
+    name: GLM
+    patterns: ['\bglm\b']
   - id: unspecified
     name: Unspecified
     patterns: ['\bllms?\b', '\bai\b']
@@ -103,3 +110,9 @@ ignore:
     why: says another pull request is AI-generated; discloses nothing of its own
   - line: 'copilot: add GitHub Copilot instructions'
     why: a commit subject whose area is "copilot", about a file for the tool
+  - line: '`Assisted-by:` trailer.'
+    why: the end of a sentence saying the commits carry the trailer, which they do; names no tool
+  - line: '- `Signed-off-by` and `Assisted-by` trailers present on all commits'
+    why: a checklist line saying the commits carry the trailers, which they do; names no tool
+  - line: '- `Signed-off-by` and `Assisted-by` trailers present on all commits; Commit 2'
+    why: a checklist line saying the commits carry the trailers, which they do; names no tool
