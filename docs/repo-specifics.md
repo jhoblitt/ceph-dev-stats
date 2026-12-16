@@ -225,11 +225,13 @@ project.
 ### Tool families
 - **Varies:** which tools the project's contributors name, and the spellings
   that need a ruling.
-- **ceph:** Copilot, Cursor, IBM Bob, Claude, OpenAI, Gemini, and
+- **ceph:** Copilot, Cursor, IBM Bob, Claude, OpenAI, Gemini, GLM, and
   "unspecified" for a disclosure that names none. A bare "Bob" in an
-  `Assisted-by` trailer is IBM Bob.
+  `Assisted-by` trailer is IBM Bob, and Antigravity, Google's coding tool,
+  counts under Gemini.
 - **Where:** `data/tools.yaml` (`families`), `site/src/lib/colours.ts`
-  (`FAMILY_LINES`: a colour, marker and dash for each family id).
+  (`FAMILY_LINES`: a colour, marker and dash by family id, with a neutral
+  line for a family it does not list).
 - **Found:** `cephstats check`, which fails on a counted disclosure that
   matches no family.
 

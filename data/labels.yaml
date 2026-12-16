@@ -192,3 +192,8 @@ other:
   - 'open-source-day*'
   # Red Hat QE's changes to its downstream branches, rh-nautilus and others.
   - rh-qe-downstream-change
+  # A fix for a failure seen often in teuthology runs.
+  - teuthology-frequent
+  # Quantum-safe cryptography: security profiles, TLS policy and key
+  # exchange, across components.
+  - qsc
